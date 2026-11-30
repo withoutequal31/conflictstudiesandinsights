@@ -26,3 +26,11 @@ For every learning topic in every edition:
 - Add the previous edition to "Previous editions → Biweekly Conflict Insights" in the footer (newest first), above the Weekly Brief archive.
 - Remove any draft banner and `noindex` tag before publishing.
 - Keep the "Embedded in the CSI Monthly Insights app" CSS and script in every edition. csi-monthly-insights.pages.dev shows the latest brief inside its "Biweekly Brief" tab and sizes the frame from the `csi-brief-height` message.
+
+## Conflicts Monitored timelines (every edition, from 11–24 Nov 2026)
+The editor wants each theatre's "Latest development" to be the CSI dashboard's "Timeline so far" (csidashboard.pages.dev, data in `watchlist.json`), refreshed every time a new edition is published.
+- Build each new edition from the previous one, so it keeps the timeline renderer (`c.timeline` in `renderDetail`, `.md-tl` styles).
+- After filling in the editor's other content, run `python3 tools/sync-dashboard-timelines.py <edition>.html`, then copy the edition to `index.html`. It fetches the dashboard's current timelines, writes `timeline` for each tracked theatre, sets `latest` to a plain-text copy (the Monthly Insights app's text fallback reads `latest`) and removes the old write-up's `src`.
+- Theatres not on the dashboard (currently Korean Peninsula, Sudan, Russia–Europe tensions) keep the editor's written `latest`; the script lists them. Tell the editor which ones.
+- Check the timeline source links like any other, and report entries dated after the edition's reporting period ends and any entries marked unverified.
+- If the dashboard adds a theatre, add its id to `CODE` in the script.
