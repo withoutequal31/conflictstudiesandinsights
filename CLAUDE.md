@@ -21,6 +21,9 @@ For every learning topic in every edition:
 3. Write the one-line "why" beside the rating chip from those sources, e.g. "reported by one side, not independently verified".
 4. If a topic has a split rating (e.g. medium on the event, lower on its effects), keep the chip short and explain the split in the "why" line.
 
+## Questions in learning topics
+The editor wants the questions in each learning topic ("Questions to ask", and the callout labelled "Question(s) to consider") phrased neutrally, not about "us": no "we", "our" or "us" (e.g. "Do counter-infiltration drills combine…", not "Do our counter-infiltration drills…"). Rephrase the editor's questions this way, and label the callout "Question to consider" / "Questions to consider" rather than "Question(s) for us". (Set 7 Dec 2026, from the 24 Nov – 8 Dec edition.)
+
 ## Each edition
 - Check every source link opens. Reuters, ISW (understandingwar.org) and Caliber.az block automated checks, so list those for the editor to click.
 - Add the previous edition to "Previous editions → Biweekly Conflict Insights" in the footer (newest first), above the Weekly Brief archive.
