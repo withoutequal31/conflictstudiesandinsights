@@ -26,6 +26,7 @@ CODE = {
     "RU_UA": "RUS-UKR", "IL_GZ": "ISR-PAL", "IL_US_IR": "US-ISR-IRN", "IL_LB": "ISR-LBN",
     "TH_KH": "THA-KHM", "US_VE": "US-VEN", "SCS": "SCS", "TW": "TWN", "CN_JP": "CHN-JPN",
     "IN_PK": "IND-PAK", "MM": "MMR", "ME_SPILL": "ME-SPILL",
+    "RU_EU": "RUS-EUR", "KR": "KOR", "SD": "SDN",
 }
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
